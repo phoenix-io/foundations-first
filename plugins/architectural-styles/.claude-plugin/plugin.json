@@ -1,0 +1,8 @@
+{
+  "name": "architectural-styles",
+  "description": "Architectural styles such as Clean Architecture",
+  "version": "0.1.0",
+  "author": {
+    "name": "Ehsan Samavati"
+  }
+}

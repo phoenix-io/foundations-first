@@ -1,0 +1,8 @@
+{
+  "name": "foundations-first",
+  "owner": { "name": "Ehsan Samavati" },
+  "description": "focused skills that build on proven software engineering foundations",
+  "plugins": [
+    { "name": "architectural-styles", "source": "./plugins/architectural-styles" }
+  ]
+}
